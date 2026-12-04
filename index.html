@@ -20,11 +20,11 @@
 <body>
 <main>
   <h1>Filament ve Proje Takip</h1>
-  <div class="tarih">Gizlilik Politikası · Son güncelleme: 3 Aralık 2026</div>
+  <div class="tarih">Gizlilik Politikası · Son güncelleme: 4 Aralık 2026</div>
 
   <section>
     <h2>Özet</h2>
-    <p>Uygulama hesap gerektirmez. Geliştiriciye ait bir sunucu yoktur ve geliştirici hiçbir kişisel veri toplamaz, saklamaz ya da paylaşmaz. Girdiğiniz tüm bilgiler (filamentler, baskılar, fotoğraflar, dosyalar) yalnızca telefonunuzda saklanır. Uygulama ücretsizdir ve ekranın altında Google AdMob reklamı gösterir; reklam SDK'sının topladığı bilgiler aşağıdaki "Reklamlar" bölümünde anlatılmıştır.</p>
+    <p>Uygulama hesap gerektirmez. Geliştiriciye ait bir sunucu yoktur ve girdiğiniz tüm bilgiler yalnızca telefonunuzda saklanır. Ekranın altında Google AdMob reklamı gösterilir ve hangi ekranların ne kadar kullanıldığını görmek için Google Firebase Analytics ile anonim, toplu kullanım istatistiği toplanır.</p>
   </section>
 
   <section>
@@ -48,14 +48,18 @@
   </section>
 
   <section>
-    <h2>Reklamlar</h2>
-    <p>Uygulama, ekranın altında Google AdMob (Google Mobile Ads SDK) ile banner reklam gösterir. Reklam göstermek, ölçmek ve kötüye kullanımı önlemek için Google şu bilgileri toplayabilir: IP adresi ve buna dayalı yaklaşık konum, reklam etkileşimleri (gösterim, tıklama), cihaz ve uygulama bilgileri, çökme ve performans verileri. Uygulama ilk açıldığında iOS size "takip" izni sorar; izin verirseniz Google reklam tanımlayıcısını (IDFA) kişiselleştirilmiş reklam için kullanabilir. İzin vermezseniz yalnızca kişiselleştirilmemiş reklam gösterilir. Bu izni istediğiniz zaman Ayarlar &gt; Gizlilik ve Güvenlik &gt; Takip bölümünden değiştirebilirsiniz.</p>
-    <p>Filament, baskı, fotoğraf ve dosya bilgileriniz reklam SDK'sına verilmez. Google'ın verileri nasıl kullandığı: <a href="https://policies.google.com/technologies/partner-sites">Google ortak siteleri ve uygulamaları</a>, <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>.</p>
+    <h2>Reklamlar (Google AdMob)</h2>
+    <p>Ekranın altında Google AdMob banner reklamı gösterilir. Uygulama ilk açıldığında iOS'un App Tracking Transparency penceresiyle takip izni istenir; izin vermezseniz yalnızca kişiselleştirilmemiş reklam gösterilir ve uygulama aynı şekilde çalışır. Google Mobile Ads SDK'sı reklam göstermek ve ölçmek için cihaz kimliği (yalnızca izin verirseniz reklam kimliği/IDFA), IP adresinden yaklaşık konum, reklam etkileşimleri ve tanılama verileri gibi bilgileri toplayabilir. Filament, baskı ve fotoğraf verileriniz reklam SDK'sına verilmez. Ayrıntılar: <a href="https://policies.google.com/technologies/ads">Google reklam politikaları</a>.</p>
+  </section>
+
+  <section>
+    <h2>Kullanım istatistikleri (Google Firebase Analytics)</h2>
+    <p>Uygulamanın hangi bölümlerinin daha çok kullanıldığını görüp geliştirmek için Google Firebase Analytics kullanılır. Toplanan bilgiler: hangi ekranların açıldığı (ör. "Filamentlerim", "Galeri", "Sepet") ve uygulamada geçirilen süre, ayrıca cihaz modeli, işletim sistemi sürümü, uygulama sürümü ve IP adresinden yaklaşık ülke/bölge gibi genel bilgiler. Bu veriler adınız, e-postanız ya da başka bir kimlik bilgisiyle ilişkilendirilmez; geliştirici yalnızca toplu istatistikleri görür, tek tek kullanıcıları izlemez. Filament, baskı, fotoğraf, not ya da API anahtarı gibi girdiğiniz içerikler gönderilmez. Ayrıntılar: <a href="https://firebase.google.com/support/privacy">Firebase gizlilik</a>.</p>
   </section>
 
   <section>
     <h2>Üçüncü taraflar</h2>
-    <p>Reklam için kullanılan Google AdMob dışında uygulamada üçüncü taraf analiz ya da takip aracı bulunmaz. Uygulamada anılan marka ve mağaza adları sahiplerinin tescilli markalarıdır; uygulama bu şirketlerle bağlantılı değildir.</p>
+    <p>Yukarıda anlatılan Google AdMob ve Google Firebase Analytics dışında üçüncü taraf reklam, analiz ya da takip aracı bulunmaz. Uygulamada anılan marka ve mağaza adları sahiplerinin tescilli markalarıdır; uygulama bu şirketlerle bağlantılı değildir.</p>
   </section>
 
   <section>
@@ -70,7 +74,7 @@
 
   <section>
     <h2>Privacy Policy (English)</h2>
-    <p>This app has no accounts, and the developer does not collect, store or share any personal data. The app is free and shows Google AdMob banner ads; the Google Mobile Ads SDK may collect your IP address and approximate location, ad interactions, device and app information, and crash/performance data to serve and measure ads. iOS asks for tracking permission on first launch: if you allow it, Google may use the advertising identifier (IDFA) for personalised ads; otherwise only non-personalised ads are shown. You can change this in Settings &gt; Privacy &amp; Security &gt; Tracking. Your filaments, projects, photos and files are never given to the ad SDK. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data</a>. Your filaments, projects, photos, model files and cart stay on your device; API keys are stored in the iOS Keychain. The app connects to the internet only when you act: to read the product pages you saved, and — only if you add your own Anthropic or OpenAI API key and give consent — to send a spool photo or the filament's brand, material, colour and weight to that provider. You can withdraw consent or delete the key in Settings at any time. Brand and store names belong to their owners; the app is not affiliated with them. Contact: <a href="https://github.com/AminoAsit/filament-takip-uygulamasi/issues">GitHub issues</a></p>
+    <p>This app has no accounts and no developer-run server. It shows Google AdMob banner ads (personalised only if you allow tracking in the iOS App Tracking Transparency prompt; otherwise non-personalised) and uses Google Firebase Analytics to collect anonymous, aggregate usage statistics — which screens are opened and time spent in the app, plus general device, OS, app version and approximate region information. These are not linked to your identity; the developer only sees aggregate figures. Your filaments, projects, photos, model files and cart stay on your device; API keys are stored in the iOS Keychain. The app connects to the internet only when you act: to read the product pages you saved, and — only if you add your own Anthropic or OpenAI API key and give consent — to send a spool photo or the filament's brand, material, colour and weight to that provider. You can withdraw consent or delete the key in Settings at any time. Brand and store names belong to their owners; the app is not affiliated with them. Contact: <a href="https://github.com/AminoAsit/filament-takip-uygulamasi/issues">GitHub issues</a></p>
   </section>
 </main>
 </body>
