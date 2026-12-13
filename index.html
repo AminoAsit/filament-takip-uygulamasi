@@ -20,16 +20,27 @@
 <body>
 <main>
   <h1>Filament ve Proje Takip</h1>
-  <div class="tarih">Gizlilik Politikası · Son güncelleme: 4 Aralık 2026</div>
+  <div class="tarih">Gizlilik Politikası · Son güncelleme: 13 Aralık 2026</div>
 
   <section>
     <h2>Özet</h2>
-    <p>Uygulama hesap gerektirmez. Geliştiriciye ait bir sunucu yoktur ve girdiğiniz tüm bilgiler yalnızca telefonunuzda saklanır. Ekranın altında Google AdMob reklamı gösterilir ve hangi ekranların ne kadar kullanıldığını görmek için Google Firebase Analytics ile anonim, toplu kullanım istatistiği toplanır.</p>
+    <p>Uygulama hesap gerektirmez; girdiğiniz bilgiler telefonunuzda saklanır. İsterseniz hesap açıp seçtiğiniz projeleri paylaşabilirsiniz; yalnızca bu projeler ve hesap bilgileriniz sunucuda tutulur. Ekranın altında Google AdMob reklamı gösterilir ve hangi ekranların ne kadar kullanıldığını görmek için Google Firebase Analytics ile anonim, toplu kullanım istatistiği toplanır.</p>
   </section>
 
   <section>
     <h2>Cihazda saklanan bilgiler</h2>
-    <p>Filament kayıtlarınız (marka, malzeme, renk, stok, fiyat, linkler, notlar), baskı projeleriniz, eklediğiniz fotoğraflar ve STL/3MF dosyaları, sepetiniz ve fiyat sonuçları yalnızca telefonunuzda tutulur. Girdiğiniz yapay zeka API anahtarları iOS Anahtar Zinciri'nde şifreli saklanır. Uygulamayı silince bunlar da silinir. Yedek dosyasını nereye kaydedeceğinize (ör. iCloud Drive) siz karar verirsiniz.</p>
+    <p>Filament kayıtlarınız (marka, malzeme, renk, stok, fiyat, linkler, notlar), baskı projeleriniz, eklediğiniz fotoğraflar ve STL/3MF dosyaları, sepetiniz ve fiyat sonuçları, siz paylaşmadıkça yalnızca telefonunuzda tutulur. Girdiğiniz yapay zeka API anahtarları iOS Anahtar Zinciri'nde ya da Android Keystore ile şifreli saklanır. Uygulamayı silince bunlar da silinir. Yedek dosyasını nereye kaydedeceğinize (ör. iCloud Drive) siz karar verirsiniz.</p>
+  </section>
+
+  <section>
+    <h2>Hesap ve bulut paylaşımı (isteğe bağlı)</h2>
+    <p>Hesap açmadan uygulamanın tüm temel özelliklerini kullanabilirsiniz. Hesap açıp proje paylaşırsanız şu veriler sunucuda saklanır:</p>
+    <ul>
+      <li><b>Hesap:</b> e-posta adresiniz, kullanıcı adınız ve görünen adınız. Apple ya da Google ile girerseniz bu sağlayıcıdan hesap kimliği, e-posta ve (izin verirseniz) adınız alınır. Kullanıcı adınız ve görünen adınız diğer kullanıcılara görünür; e-postanız görünmez. Profiliniz, uygulamaya giriş yapmış kullanıcılarca Keşfet → Kişiler'de bulunabilir.</li>
+      <li><b>Paylaştığınız projeler:</b> başlık, açıklama, kategori, kullanılan filamentlerin bilgisi, model linki, fotoğraflar ve STL/3MF dosyası. Yalnızca proje formunda ya da paylaşım ekranlarında paylaşmayı seçtiğiniz projeler yüklenir; "Herkese açık" projeleri giriş yapmayanlar da görebilir.</li>
+      <li><b>Etkileşimler:</b> profil açıklamanız ve yazdığınız yorumlar (görebilen herkes adınızla birlikte görür), beğenileriniz (başkaları yalnızca sayıyı, proje sahibi beğendiğinizi bildirimle görür), projeyi kimlerle paylaştığınız, indirme sayısı, şikâyetleriniz, engellediğiniz kullanıcılar, kimi takip ettiğiniz, sizi kimin takip ettiği ve uygulama içi bildirimleriniz. Takip ve takipçi listelerini giriş yapmış diğer kullanıcılar da görebilir.</li>
+    </ul>
+    <p>Bu veriler geliştirici adına hizmet veren Supabase (hesap ve veritabanı, AB – İrlanda) ve Cloudflare R2 (dosyalar) üzerinde tutulur; reklam için kullanılmaz ve satılmaz. Bir paylaşımı geri çekince dosyaları, beğenileri ve yorumları silinir; yorumunuzu istediğiniz zaman silebilirsiniz. Şikâyet edilen projeleri ve yorumları geliştirici inceleyebilir. Ayarlar → "Hesabı Kalıcı Olarak Sil" hesabınızı ve buluttaki tüm verilerinizi siler. Başkalarının daha önce indirdiği kopyalar onların telefonunda kalır. Uygunsuz içeriği proje ekranından şikâyet edebilir, kullanıcıyı engelleyebilirsiniz. Ayrıntılar: <a href="https://supabase.com/privacy">Supabase</a>, <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>.</p>
   </section>
 
   <section>
@@ -39,7 +50,7 @@
 
   <section>
     <h2>İnternet bağlantısı</h2>
-    <p>Uygulama yalnızca siz bir işlem başlattığınızda internete bağlanır:</p>
+    <p>Reklam ve kullanım istatistiği ile açık oturumun yenilenmesi dışında uygulama yalnızca siz bir işlem başlattığınızda internete bağlanır:</p>
     <ul>
       <li><b>Ürün linkleri:</b> Bir filamente eklediğiniz ürün linkinin sayfası açılarak görsel, ad ve fiyat okunur. Bu sırada kişisel bilgi gönderilmez; site, her web sitesinde olduğu gibi IP adresinizi görebilir.</li>
       <li><b>Yapay zeka (isteğe bağlı):</b> Kendi Anthropic (Claude) ya da OpenAI API anahtarınızı girip izin verirseniz, "Fotoğrafla doldur" seçtiğiniz makara fotoğrafını, fiyat araması ise filamentin marka, malzeme, renk ve ağırlık bilgisini sizin anahtarınızla bu sağlayıcıya gönderir. Gönderimden önce izniniz istenir; izni ve anahtarı Ayarlar'dan istediğiniz zaman kaldırabilirsiniz. Bu veriler sağlayıcının koşullarına tabidir: <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>, <a href="https://openai.com/policies/privacy-policy">OpenAI</a>.</li>
@@ -49,7 +60,7 @@
 
   <section>
     <h2>Reklamlar (Google AdMob)</h2>
-    <p>Ekranın altında Google AdMob banner reklamı gösterilir. Uygulama ilk açıldığında iOS'un App Tracking Transparency penceresiyle takip izni istenir; izin vermezseniz yalnızca kişiselleştirilmemiş reklam gösterilir ve uygulama aynı şekilde çalışır. Google Mobile Ads SDK'sı reklam göstermek ve ölçmek için cihaz kimliği (yalnızca izin verirseniz reklam kimliği/IDFA), IP adresinden yaklaşık konum, reklam etkileşimleri ve tanılama verileri gibi bilgileri toplayabilir. Filament, baskı ve fotoğraf verileriniz reklam SDK'sına verilmez. Ayrıntılar: <a href="https://policies.google.com/technologies/ads">Google reklam politikaları</a>.</p>
+    <p>Ekranın altında Google AdMob banner reklamı gösterilir. Uygulama ilk açıldığında iPhone'da App Tracking Transparency penceresiyle takip izni istenir; izin vermezseniz yalnızca kişiselleştirilmemiş reklam gösterilir ve uygulama aynı şekilde çalışır. Google Mobile Ads SDK'sı reklam göstermek ve ölçmek için cihaz kimliği (yalnızca izin verirseniz reklam kimliği/IDFA), IP adresinden yaklaşık konum, reklam etkileşimleri ve tanılama verileri gibi bilgileri toplayabilir. Filament, baskı ve fotoğraf verileriniz reklam SDK'sına verilmez. Ayrıntılar: <a href="https://policies.google.com/technologies/ads">Google reklam politikaları</a>.</p>
   </section>
 
   <section>
@@ -67,6 +78,14 @@
     <p>Uygulama çocuklardan bilerek veri toplamaz.</p>
   </section>
 
+  <section id="hesap-silme">
+    <h2>Hesap ve veri silme</h2>
+    <p><b>Uygulamadan (hemen):</b> Filament uygulaması → Ayarlar → "Hesabı Kalıcı Olarak Sil". Hesabınız, profiliniz, paylaştığınız projeler ve dosyaları, yorumlarınız, beğenileriniz, takipleriniz ve bildirimleriniz kalıcı olarak silinir.</p>
+    <p><b>Uygulama yüklü değilse:</b> <a href="https://github.com/AminoAsit/filament-takip-uygulamasi/issues/new?title=Hesap%20silme%20iste%C4%9Fi">buradan</a> yalnızca kullanıcı adınızı yazarak silme isteği gönderin. Bu sayfa herkese açıktır; e-posta adresinizi ya da başka kişisel bilgi yazmayın. Hesabın size ait olduğu doğrulandıktan sonra en geç 30 gün içinde silinir.</p>
+    <p>Hesabınızı silmeden tek bir paylaşımı Ayarlar → Paylaşımlarım'dan geri çekebilir, yorumlarınızı tek tek silebilirsiniz.</p>
+    <p><b>Account deletion:</b> In the app, open Settings → "Hesabı Kalıcı Olarak Sil" to permanently delete your account and all cloud data. If you no longer have the app, use the link above and include only your username.</p>
+  </section>
+
   <section>
     <h2>Destek ve iletişim</h2>
     <p>Soru, öneri ve hata bildirimleriniz için <a href="https://github.com/AminoAsit/filament-takip-uygulamasi/issues">buradan</a> yazabilirsiniz.</p>
@@ -74,7 +93,7 @@
 
   <section>
     <h2>Privacy Policy (English)</h2>
-    <p>This app has no accounts and no developer-run server. It shows Google AdMob banner ads (personalised only if you allow tracking in the iOS App Tracking Transparency prompt; otherwise non-personalised) and uses Google Firebase Analytics to collect anonymous, aggregate usage statistics — which screens are opened and time spent in the app, plus general device, OS, app version and approximate region information. These are not linked to your identity; the developer only sees aggregate figures. Your filaments, projects, photos, model files and cart stay on your device; API keys are stored in the iOS Keychain. The app connects to the internet only when you act: to read the product pages you saved, and — only if you add your own Anthropic or OpenAI API key and give consent — to send a spool photo or the filament's brand, material, colour and weight to that provider. You can withdraw consent or delete the key in Settings at any time. Brand and store names belong to their owners; the app is not affiliated with them. Contact: <a href="https://github.com/AminoAsit/filament-takip-uygulamasi/issues">GitHub issues</a></p>
+    <p>No account is needed to use this app. If you choose to create one (email, Apple or Google), we store your email, username and display name, plus the projects you choose to share (title, description, filaments, link, photos, model file), your profile text, likes and comments, who you share them with, and your reports and blocks. This data is hosted by Supabase (EU, Ireland) and Cloudflare R2, is not used for advertising and is not sold. Your username and display name are visible to others; your email is not. Public projects can be seen by anyone using the app. You can remove a shared project or permanently delete your account and all cloud data in Settings. The app shows Google AdMob banner ads (personalised only if you allow tracking in the iOS App Tracking Transparency prompt; otherwise non-personalised) and uses Google Firebase Analytics to collect anonymous, aggregate usage statistics — which screens are opened and time spent in the app, plus general device, OS, app version and approximate region information. These are not linked to your identity; the developer only sees aggregate figures. Filaments, projects, photos, model files and cart stay on your device unless you share a project; API keys are stored in the iOS Keychain or Android Keystore. Apart from ads, statistics and keeping you signed in, the app connects to the internet only when you act: to share or open shared projects, to read the product pages you saved, and — only if you add your own Anthropic or OpenAI API key and give consent — to send a spool photo or the filament's brand, material, colour and weight to that provider. You can withdraw consent or delete the key in Settings at any time. Brand and store names belong to their owners; the app is not affiliated with them. Contact: <a href="https://github.com/AminoAsit/filament-takip-uygulamasi/issues">GitHub issues</a></p>
   </section>
 </main>
 </body>
